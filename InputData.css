@@ -1,0 +1,31 @@
+body {
+  background-color: #a1a5a9;
+}
+
+h2 {
+  font-weight: 600;
+  color: #565d5c;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card-body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.table {
+  margin-top: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead th {
+  background-color: #a29ea8;
+}
+
+.btn-primary {
+  border-radius: 8px;
+}
